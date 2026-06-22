@@ -1,0 +1,14 @@
+{
+  "name": "stok-benang-workspace",
+  "version": "1.0.0",
+  "description": "Workspace for Stok Benang Project",
+  "scripts": {
+    "postinstall": "npm install --prefix stok-benang-api && npm install --prefix stok-benang-web",
+    "dev:api": "npm --prefix stok-benang-api run dev",
+    "dev:web": "npm --prefix stok-benang-web run dev",
+    "dev": "npx concurrently \"npm run dev:api\" \"npm run dev:web\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
